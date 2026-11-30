@@ -5,7 +5,7 @@
 <a name="top"></a>
 
 <p align="center">
-  <a href="#me"><b>Me</b></a> • <a href="#glance"><b>At a Glance</b></a> • <a href="#journey"><b>Journey</b></a> • <a href="#now"><b>Now</b></a> • <a href="#latest"><b>Latest Release</b></a> • <a href="#auraf"><b>AURAF</b></a> • <a href="#arsenal"><b>Arsenal</b></a> • <a href="#philosophy"><b>Philosophy</b></a> • <a href="#projects"><b>Projects</b></a> • <a href="#packages"><b>Packages</b></a> • <a href="#showcase"><b>Showcase</b></a> • <a href="#roles"><b>Leadership</b></a> • <a href="#certifications"><b>Certifications</b></a> • <a href="#services"><b>Services</b></a> • <a href="#casestudies"><b>Case Studies</b></a> • <a href="#faq"><b>FAQ</b></a> • <a href="#beyond"><b>Beyond Code</b></a> • <a href="#stats"><b>Stats</b></a> • <a href="#achievements"><b>Achievements</b></a> • <a href="#wanna-chat"><b>Contact</b></a>
+  <a href="#me"><b>Me</b></a> • <a href="#doctor"><b>Doctor</b></a> • <a href="#glance"><b>At a Glance</b></a> • <a href="#journey"><b>Journey</b></a> • <a href="#now"><b>Now</b></a> • <a href="#latest"><b>Latest Release</b></a> • <a href="#auraf"><b>AURAF</b></a> • <a href="#arsenal"><b>Arsenal</b></a> • <a href="#orbit"><b>Skill Meter</b></a> • <a href="#philosophy"><b>Philosophy</b></a> • <a href="#projects"><b>Projects</b></a> • <a href="#packages"><b>Packages</b></a> • <a href="#showcase"><b>Showcase</b></a> • <a href="#roles"><b>Leadership</b></a> • <a href="#certifications"><b>Certifications</b></a> • <a href="#services"><b>Services</b></a> • <a href="#casestudies"><b>Case Studies</b></a> • <a href="#faq"><b>FAQ</b></a> • <a href="#beyond"><b>Beyond Code</b></a> • <a href="#stats"><b>Stats</b></a> • <a href="#achievements"><b>Achievements</b></a> • <a href="#wanna-chat"><b>Contact</b></a>
 </p>
 
 <p align="center">
@@ -66,6 +66,62 @@ I'm **Muhammad Hammas Rasheed**, a Computer Science undergraduate at **UET Taxil
 <blockquote align="center">
 💡 <b>Fun Fact:</b> I've been breaking (and successfully fixing) production systems and computational code since I was 13!
 </blockquote>
+
+<h6 align="center"><sub>█████████████████████████████████████████████████████████</sub></h6>
+
+<a name="doctor"></a>
+
+## 🩺 `$ hammas doctor`
+
+<p align="center"><i>Every Flutter dev runs <code>flutter doctor</code>. Here's mine, run on me.</i></p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=700&pause=200&color=2DD4BF&background=0D1B2A&center=false&vCenter=false&multiline=true&width=800&height=250&lines=%24+hammas+doctor;Doctor+summary+%28to+see+all+details%2C+run+hammas+doctor+-v%29%3A;%5B%E2%9C%93%5D+Flutter+%282%2B+years+%C2%B7+iOS+%C2%B7+Android+%C2%B7+Web%29;%5B%E2%9C%93%5D+Architecture+%28Clean+Architecture+%C2%B7+Riverpod+%C2%B7+BLoC%29;%5B%E2%9C%93%5D+Motion+%28hand-built%3A+CustomPainter+%C2%B7+shaders+%C2%B7+springs%29;%5B%E2%9C%93%5D+Backend+%28Firebase+%C2%B7+Supabase+%C2%B7+SQLite+%C2%B7+REST%29;%5B%E2%9C%93%5D+UI%2FUX+design+%28Figma+%C2%B7+Moqups+%E2%86%92+pixel-accurate+Flutter%29;%5B%E2%9C%93%5D+Open+source+%283+packages+published+on+pub.dev%29;%5B%E2%9C%93%5D+Research+%28AURAF+%C2%B7+adaptive+on-device+AI+for+Flutter%29;%5B%21%5D+C%2B%2B+systems+programming+%28in+progress%29;%E2%80%A2+No+issues+found%21+Ready+to+build+your+next+app." width="100%" alt="Typing terminal running hammas doctor: Flutter, architecture, motion, backend, design, open source and research all checked, C++ in progress" />
+</p>
+
+<details>
+<summary><b>📄 Click to open <code>hammas.dart</code></b></summary>
+<br>
+
+```dart
+import 'package:life/coffee.dart';
+
+class HammasRasheed extends Developer with Designer, Researcher {
+  @override
+  final String name = 'Muhammad Hammas Rasheed';
+  final String base = 'Taxila, Pakistan 🇵🇰';
+  final String university = 'UET Taxila · BS Computer Science';
+
+  final Map<String, List<String>> stack = const {
+    'mobile':   ['Flutter', 'Dart', 'FlutterFlow'],
+    'state':    ['Riverpod', 'BLoC'],
+    'backend':  ['Firebase', 'Supabase', 'SQLite', 'REST'],
+    'design':   ['Figma', 'Moqups'],
+    'research': ['AURAF', 'on-device LLMs'],
+  };
+
+  final List<String> published = const [
+    'holo_card',
+    'gesture_physics_animator',
+    'safe_flex',
+  ];
+
+  Stream<String> get currently async* {
+    yield 'Shipping production-ready Flutter apps';
+    yield 'Building AURAF, my final-year research project';
+    yield 'Levelling up in C++ systems programming';
+  }
+
+  bool get availableForFreelance => true;
+
+  @override
+  Widget build(BuildContext context) => const CleanArchitecture(
+        child: HandBuiltAnimations(),
+      );
+}
+```
+
+</details>
 
 <h6 align="center"><sub>█████████████████████████████████████████████████████████</sub></h6>
 
@@ -255,6 +311,25 @@ HoloCard(
 
 <p align="center"><i>My part: literature survey, model and runtime comparison, State Collector, token_guard, automated tests, example apps, CI and the reports.</i></p>
 
+### 🧬 How AURAF decides, per request
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0F2A33','primaryTextColor':'#E2E8F0','primaryBorderColor':'#14B8A6','lineColor':'#2DD4BF','edgeLabelBackground':'#0D1B2A','textColor':'#E2E8F0','secondaryColor':'#0D1B2A','tertiaryColor':'#0D1B2A','clusterBkg':'#0B1622','clusterBorder':'#0F766E','fontFamily':'Fira Code, monospace'}}}%%
+flowchart TB
+    APP(["📱 Flutter app<br/>AI request"]) --> SC
+    subgraph AURAF["🌐 auraf"]
+        direction LR
+        SC["📡 State Collector<br/>battery · network · thermal · memory · cost"] --> DE{"🧠 Decision Engine<br/>drift-plus-penalty"}
+    end
+    DE -- "how much context?" --> TG["🛡️ token_guard<br/>trim to budget"]
+    DE -- "where does it run?" --> HB["🧠 hybrid_brain<br/>cloud ⇄ device"]
+    DE -- "which local config?" --> EF["🔧 edge_forge<br/>model · quant · threads"]
+    TG --> HB
+    HB -- online --> CLOUD(["☁️ Cloud LLM"])
+    HB -- "offline / cheaper" --> EF
+    EF --> LOCAL(["📲 On-device model"])
+```
+
 <h6 align="center"><sub>█████████████████████████████████████████████████████████</sub></h6>
 
 <a name="arsenal"></a>
@@ -345,6 +420,20 @@ HoloCard(
 ![Linux](https://img.shields.io/badge/Linux-0D9488?style=flat-square&logo=linux&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-0F766E?style=flat-square&logo=androidstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-14B8A6?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+<h6 align="center"><sub>█████████████████████████████████████████████████████████</sub></h6>
+
+<a name="orbit"></a>
+
+## 📶 Skill Meter
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=150&color=0:0D1B2A,55:0F766E,100:14B8A6&text=Skill%20Meter&fontSize=48&fontColor=E2E8F0&animation=twinkling&desc=self-assessed%20%C2%B7%20always%20levelling%20up&descSize=16&descAlignY=72&fontAlignY=40" width="100%" alt="Skill Meter" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=800&pause=150&color=2DD4BF&background=0D1B2A&center=false&vCenter=false&multiline=true&width=640&height=220&lines=%3E+skill_meter.dart;Flutter+%26+Dart%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%C2%A0%C2%A0Advanced;Custom+animation%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%C2%A0%C2%A0Advanced;Riverpod+%C2%B7+BLoC%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%C2%A0%C2%A0Advanced;Clean+Architecture%C2%A0%C2%A0%C2%A0%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%C2%A0%C2%A0Advanced;Figma+UI%2FUX%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%C2%A0%C2%A0Strong;Firebase+%C2%B7+Supabase%C2%A0%C2%A0%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%C2%A0%C2%A0Strong;Python%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%C2%A0%C2%A0Comfortable;C%2B%2B+systems%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%C2%A0%C2%A0Learning" alt="Typing skill meter: Flutter and Dart, custom animation, Riverpod and BLoC, and Clean Architecture advanced; Figma and Firebase/Supabase strong; Python comfortable; C++ learning" />
+</p>
 
 <h6 align="center"><sub>█████████████████████████████████████████████████████████</sub></h6>
 
@@ -710,6 +799,10 @@ Stepping up to empower my community, manage technical systems, and drive social 
 
 ## 🤝 What I Can Build For You
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2200&pause=900&color=14B8A6&center=true&vCenter=true&multiline=false&width=520&height=45&lines=Got+an+app+idea%3F;I+design+it+in+Figma.;I+build+it+in+Flutter.;I+ship+it+to+the+stores." alt="Got an app idea? I design it in Figma, build it in Flutter, and ship it to the stores." />
+</p>
+
 <table width="100%" align="center">
   <tr>
     <td width="25%" align="center" valign="top">
@@ -732,6 +825,19 @@ Stepping up to empower my community, manage technical systems, and drive social 
 </table>
 
 <p align="center"><i>Open to freelance contracts, collaborations, and long-term remote roles.</i></p>
+
+### 🛤️ From idea to the App Store
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0F2A33','primaryTextColor':'#E2E8F0','primaryBorderColor':'#14B8A6','lineColor':'#2DD4BF','edgeLabelBackground':'#0D1B2A','textColor':'#E2E8F0','fontFamily':'Fira Code, monospace'}}}%%
+flowchart LR
+    A(["💬 Discovery call"]) --> B["📐 Scope &<br/>Figma wireframes"]
+    B --> C["⚙️ Build sprints<br/>weekly demo builds"]
+    C --> D["🧪 Testing on<br/>real devices"]
+    D --> E["🚀 Play Store &<br/>App Store release"]
+    E --> F(["🛟 Handover &<br/>support"])
+    C -. "your feedback" .-> B
+```
 
 <h6 align="center"><sub>█████████████████████████████████████████████████████████</sub></h6>
 
@@ -1042,6 +1148,7 @@ Stepping up to empower my community, manage technical systems, and drive social 
   </picture>
 </p>
 
+
 <h6 align="center"><sub>█████████████████████████████████████████████████████████</sub></h6>
 
 <a name="milestones"></a>
@@ -1082,6 +1189,11 @@ Stepping up to empower my community, manage technical systems, and drive social 
 <a name="wanna-chat"></a>
 
 ## 🔗 Let's Connect
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=130&color=0:0F766E,100:14B8A6&text=Available%20for%20New%20Projects&fontSize=34&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&desc=Freelance%20%C2%B7%20Remote%20%C2%B7%20Full-time%20%20%7C%20%20Pakistan%20%28UTC%2B5%29&descSize=16&descAlignY=72" width="100%" alt="Available for new projects: freelance, remote and full-time, based in Pakistan (UTC+5)" /><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2000&pause=800&color=2DD4BF&center=true&vCenter=true&multiline=false&width=520&height=40&lines=%F0%9F%9F%A2+Open+for+freelance+%26+remote+work;Have+a+Flutter+project+in+mind%3F;Let%27s+build+it+together+%E2%86%93" alt="Open for freelance and remote work" />
+</p>
 
 <p align="center">
   Open to freelance work, collaborations, and full-time opportunities.<br>
