@@ -637,19 +637,19 @@ flowchart TB
 <table align="center" width="100%">
   <tr>
     <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/HammasT1/pour_flutter/main/assets/pour_flutter-GIF.gif" width="100%" alt="Pour live preview" /><br/>
+      <img src="https://raw.githubusercontent.com/HammasT1/pour_flutter/main/assets/screenshots/demo.gif" width="100%" alt="Pour live preview" /><br/>
       <sub><b>Live Preview</b></sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/HammasT1/pour_flutter/main/assets/carousel.png" width="100%" alt="Pour bottle carousel" /><br/>
+      <img src="https://raw.githubusercontent.com/HammasT1/pour_flutter/main/assets/screenshots/01_home.png" width="100%" alt="Pour bottle carousel" /><br/>
       <sub><b>Bottle Carousel</b></sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/HammasT1/pour_flutter/main/assets/pour.png" width="100%" alt="Pour in motion" /><br/>
+      <img src="https://raw.githubusercontent.com/HammasT1/pour_flutter/main/assets/screenshots/02_hold_to_pour.png" width="100%" alt="Pour in motion" /><br/>
       <sub><b>Pour in Motion</b></sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/HammasT1/pour_flutter/main/assets/fill_screen.png" width="100%" alt="Pour fill screen" /><br/>
+      <img src="https://raw.githubusercontent.com/HammasT1/pour_flutter/main/assets/screenshots/03_color_wash.png" width="100%" alt="Pour fill screen" /><br/>
       <sub><b>Fill Screen</b></sub>
     </td>
   </tr>
