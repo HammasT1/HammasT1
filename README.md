@@ -314,7 +314,7 @@ HoloCard(
 ### 🧬 How AURAF decides, per request
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0F2A33','primaryTextColor':'#E2E8F0','primaryBorderColor':'#14B8A6','lineColor':'#2DD4BF','edgeLabelBackground':'#0D1B2A','textColor':'#E2E8F0','secondaryColor':'#0D1B2A','tertiaryColor':'#0D1B2A','clusterBkg':'#0B1622','clusterBorder':'#0F766E','fontFamily':'Fira Code, monospace'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0F2A33','primaryTextColor':'#E2E8F0','primaryBorderColor':'#14B8A6','lineColor':'#2DD4BF','edgeLabelBackground':'#0D1B2A','textColor':'#E2E8F0','secondaryColor':'#0D1B2A','tertiaryColor':'#0D1B2A','clusterBkg':'#0B1622','clusterBorder':'#0F766E'}}}%%
 flowchart TB
     APP(["📱 Flutter app<br/>AI request"]) --> SC
     subgraph AURAF["🌐 auraf"]
@@ -831,7 +831,7 @@ Stepping up to empower my community, manage technical systems, and drive social 
 ### 🛤️ From idea to the App Store
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0F2A33','primaryTextColor':'#E2E8F0','primaryBorderColor':'#14B8A6','lineColor':'#2DD4BF','edgeLabelBackground':'#0D1B2A','textColor':'#E2E8F0','fontFamily':'Fira Code, monospace'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0F2A33','primaryTextColor':'#E2E8F0','primaryBorderColor':'#14B8A6','lineColor':'#2DD4BF','edgeLabelBackground':'#0D1B2A','textColor':'#E2E8F0'}}}%%
 flowchart LR
     A(["💬 Discovery call"]) --> B["📐 Scope &<br/>Figma wireframes"]
     B --> C["⚙️ Build sprints<br/>weekly demo builds"]
