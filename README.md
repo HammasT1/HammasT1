@@ -613,18 +613,20 @@ flowchart TB
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/HammasT1/Pizzaro/main/assets/images/pizzas/pizzaro-GIF-compressed.gif" width="200" alt="Pizzaro live preview" /><br/>
+    <td width="12.5%"></td>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/HammasT1/Pizzaro/main/assets/images/pizzas/pizzaro-GIF-compressed.gif" width="100%" alt="Pizzaro live preview" /><br/>
       <sub><b>Live Preview</b></sub>
     </td>
-    <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/HammasT1/Pizzaro/main/assets/images/pizzas/main-screen.jpeg" width="200" alt="Pizzaro main screen" /><br/>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/HammasT1/Pizzaro/main/assets/images/pizzas/main-screen.jpeg" width="100%" alt="Pizzaro main screen" /><br/>
       <sub><b>Main Screen</b></sub>
     </td>
-    <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/HammasT1/Pizzaro/main/assets/images/pizzas/Menu-screen.jpeg" width="200" alt="Pizzaro menu screen" /><br/>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/HammasT1/Pizzaro/main/assets/images/pizzas/Menu-screen.jpeg" width="100%" alt="Pizzaro menu screen" /><br/>
       <sub><b>Menu Screen</b></sub>
     </td>
+    <td width="12.5%"></td>
   </tr>
 </table>
 
